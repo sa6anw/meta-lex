@@ -1,0 +1,15 @@
+# ~/.bashrc: managed by meta-lex/ansible. Local additions: ~/.bashrc.local
+
+export PS1='\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
+export XDG_RUNTIME_DIR=/run/user/$(id -u)
+export PATH="$HOME/.local/bin:$PATH"
+
+umask 022
+
+alias ls='ls --color=auto'
+
+# >>> tui shell integration >>>
+[ -f "$HOME/.local/lib/tui/tui-shell.bash" ] && source "$HOME/.local/lib/tui/tui-shell.bash"
+# <<< tui shell integration <<<
+
+[ -f "$HOME/.bashrc.local" ] && source "$HOME/.bashrc.local"

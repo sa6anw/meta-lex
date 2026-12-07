@@ -1,0 +1,42 @@
+lex_hostname: lex
+lex_user: joakim
+
+# The meta-lex feed on GitHub Pages, published by publish-feed.sh.
+lex_feed_url: https://sa6anw.github.io/meta-lex
+lex_feed_arches:
+  - cortexa7t2hf-neon-vfpv4
+
+# Feeds to drop from /etc/opkg/base-feeds.conf (the old self-hosted feed).
+lex_feed_obsolete_pattern: 'opkg\.sa6anw\.se'
+
+# Installed from the official feed or meta-lex.
+lex_packages:
+  - joe
+  - tmux
+  - htop
+  - git
+  - unzip
+  - zip
+  - python3-pyyaml
+  - python3-httpx
+  - python3-venv
+  - python3-pip
+  - python3-curses
+  - ffmpeg
+  - alsa-utils
+  - bluealsa
+  - bluealsa-aplay
+  - wireguard-tools
+  - pcsc-lite
+  - ccid
+  - rage
+  - age-plugin-yubikey
+  - rtl-433
+  - librtlsdr-bin
+
+# Public SSH keys allowed to log in as lex_user.
+lex_authorized_keys:
+  - "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBaWQsEKvTUbfTSKEa9sEuu7LpJm9Z07eSluIQV7+AxA joakim@cameron"
+
+# lex's own applications from the meta-lex feed.
+lex_apps: []

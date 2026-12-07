@@ -1,0 +1,64 @@
+- name: Set hostname
+  become: true
+  ansible.builtin.copy:
+    dest: /etc/hostname
+    content: "{{ lex_hostname }}\n"
+    mode: "0644"
+  notify: Apply hostname
+
+- name: Map hostname to 127.0.1.1
+  become: true
+  ansible.builtin.lineinfile:
+    path: /etc/hosts
+    regexp: '^127\.0\.1\.1\s'
+    line: "127.0.1.1 {{ lex_hostname }}"
+
+- name: Drop obsolete feeds
+  become: true
+  ansible.builtin.lineinfile:
+    path: /etc/opkg/base-feeds.conf
+    regexp: "{{ lex_feed_obsolete_pattern }}"
+    state: absent
+
+- name: Add the meta-lex feed
+  become: true
+  ansible.builtin.template:
+    src: lex-feed.conf.j2
+    dest: /etc/opkg/lex-feed.conf
+    mode: "0644"
+  register: lex_feed
+
+- name: Update package lists
+  become: true
+  ansible.builtin.command: opkg update
+  changed_when: false
+  when: not ansible_check_mode
+
+- name: Install packages
+  become: true
+  community.general.opkg:
+    name: "{{ lex_packages }}"
+    state: present
+
+# Calculinux does not set XDG_RUNTIME_DIR for user services, which
+# bluealsa-cli, systemctl --user and tyt rely on.
+- name: Set XDG_RUNTIME_DIR for user managers
+  become: true
+  ansible.builtin.copy:
+    dest: /etc/systemd/system/user@.service.d/20-runtime-dir.conf
+    content: |
+      [Service]
+      Environment=XDG_RUNTIME_DIR=/run/user/%i
+    mode: "0644"
+  notify: Reload systemd
+
+- name: Add WiFi networks
+  become: true
+  ansible.builtin.template:
+    src: iwd.psk.j2
+    dest: "/var/lib/iwd/{{ item.ssid | lex_iwd_name }}.psk"
+    mode: "0600"
+  loop: "{{ wifi_networks | default([]) }}"
+  loop_control:
+    label: "{{ item.ssid }}"
+  no_log: true

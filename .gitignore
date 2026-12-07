@@ -1,0 +1,8 @@
+/build/
+/feed/
+*~
+*.swp
+*.log
+__pycache__/
+*.retry
+/ansible/secrets.yml

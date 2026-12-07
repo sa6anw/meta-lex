@@ -1,0 +1,10 @@
+# Set up lex (or a fresh SD card) after bootstrap.yml.
+#   ansible-playbook site.yml -K
+- name: Configure lex
+  hosts: lex
+  vars_files:
+    - "{{ 'secrets.yml' if 'secrets.yml' is file else 'secrets.example.yml' }}"
+  roles:
+    - { role: base, tags: base }
+    - { role: user, tags: user }
+    - { role: apps, tags: apps }

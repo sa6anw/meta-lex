@@ -1,0 +1,244 @@
+# TUI configuration. UI behavior, labels, shortcuts and actions belong here.
+
+keys:
+  up: up
+  down: down
+  left: parent
+  a: toggle-all
+  q: quit
+  m: menu
+
+  right:
+    folder: enter
+    file:
+      - "*.zip": list-zip
+
+  enter:
+    folder: enter
+    file:
+      - "*.md": edit
+      - "*.txt": edit
+      - "*": view
+
+  ctrl-k:
+    b: mark-begin
+    k: mark-end
+    c:
+      file:
+        - "*": copy
+      folder:
+        - "*": copy
+    m:
+      file:
+        - "*": move
+    y:
+      file:
+        - "*": delete
+      folder:
+        - "*": delete
+
+menu:
+  - label: "View"
+    key: v
+    action: view
+    when: file
+
+  - label: "Edit"
+    key: e
+    action: edit
+    when: file
+
+  - label: "List archive"
+    key: l
+    action: list-zip
+    when:
+      - file
+      - glob:*.zip
+
+  - separator: true
+
+  - label: "Copy"
+    key: c
+    action: copy
+    selection: auto
+
+  - label: "Move"
+    key: m
+    action: move
+    selection: auto
+
+  - label: "Delete"
+    key: d
+    action: delete
+    selection: auto
+
+  - label: "Rename"
+    key: r
+    action: rename
+    selection: current
+
+  - separator: true
+
+  - label: "Pack as ZIP"
+    key: z
+    action: pack-zip
+    selection: auto
+
+  - label: "Pack as tar.gz"
+    key: t
+    action: pack-targz
+    selection: auto
+
+  - label: "Extract archive here"
+    key: x
+    action: extract
+    when: archive
+    selection: current
+
+  - separator: true
+
+  - label: "New folder"
+    key: n
+    action: new-folder
+    selection: none
+
+  - label: "New file"
+    key: f
+    action: new-file
+    selection: none
+
+  - label: "Open shell here"
+    key: s
+    action: shell
+    selection: none
+
+  - label: "SHA-256"
+    key: h
+    action: sha256
+    selection: auto
+
+  - label: "File information"
+    key: i
+    action: info
+    selection: auto
+
+  - separator: true
+
+  - label: "Git: Status"
+    action: git-status
+    selection: none
+    when: git
+
+  - label: "Git: Pull"
+    key: p
+    action: git-pull
+    selection: none
+    when: git
+
+  - label: "Git: Add -A"
+    action: git-add
+    selection: none
+    when: git
+
+  - label: "Git: Diff"
+    action: git-diff
+    selection: none
+    when: git
+
+  - label: "Git: Log"
+    action: git-log
+    selection: none
+    when: git
+
+  - label: "Git: Commit"
+    action: git-commit
+    selection: none
+    when: git
+
+  - label: "Git: Push"
+    action: git-push
+    selection: none
+    when: git
+
+actions:
+  list-zip:
+    command:
+      - unzip -l <path>
+      - read -rp "Press Enter to continue..."
+
+  copy:
+    command: cp -v -- <path> <dir>copy_<name>
+
+  move:
+    command: mv -v -- <path> <dir>
+
+  delete:
+    command: rm -v -- <path>
+
+  rename:
+    command: 'read -rp "New name for <name>: " new_name && mv -v -- <path> "<dir>$new_name"'
+
+  view:
+    command: less <path>
+
+  edit:
+    command: joe <path>
+
+  pack-zip:
+    command: 'zip -r "<dir><name>.zip" <path>'
+
+  pack-targz:
+    command: 'tar -czvf "<dir><name>.tar.gz" <name>'
+
+  extract:
+    command:
+      - 'case "<path>" in *.zip) unzip -o -- <path> -d <dir> ;; *.tar.gz|*.tgz) tar -xzvf <path> -C <dir> ;; *.tar.bz2|*.tbz2) tar -xjvf <path> -C <dir> ;; *.tar.xz|*.txz) tar -xJvf <path> -C <dir> ;; *.tar) tar -xvf <path> -C <dir> ;; *.7z) 7z x <path> -o<dir> ;; *.rar) unrar x <path> <dir> ;; *) echo "Unsupported archive: <path>"; false ;; esac'
+      - read -rp "Press Enter to continue..."
+
+  new-folder:
+    target: none
+    command: 'read -rp "Folder name: " name && mkdir -pv -- "$name"'
+
+  new-file:
+    target: none
+    command: 'read -rp "File name: " name && touch -- "$name"'
+
+  shell:
+    target: none
+    command: 'bash'
+
+  sha256:
+    command: sha256sum <path>
+
+  info:
+    command:
+      - 'stat -- <path>'
+      - read -rp "Press Enter to continue..."
+
+  git-status:
+    target: none
+    command: git status
+
+  git-pull:
+    target: none
+    command: git pull
+
+  git-add:
+    target: none
+    command: git add -A
+
+  git-diff:
+    target: none
+    command: git diff
+
+  git-log:
+    target: none
+    command: git log --oneline --decorate -20
+
+  git-commit:
+    target: none
+    command: git commit
+
+  git-push:
+    target: none
+    command: git push

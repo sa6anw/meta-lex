@@ -1,0 +1,480 @@
+Package: age-plugin-yubikey
+Version: 0.5.1-r0
+Description: YubiKey plugin for age clients
+  An age plugin supporting YubiKeys and PIV hardware tokens
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT | Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: age-plugin-yubikey
+Homepage: https://github.com/str4d/age-plugin-yubikey
+Depends: ccid, libgcc1 (>= 14.3.0), libpcsclite1 (>= 2.0.3), musl (>= 1.2.5+git0+c47ad25ea3), pcsc-lite
+Source: age-plugin-yubikey_0.5.1.bb
+Filename: age-plugin-yubikey_0.5.1-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1202670
+MD5Sum: e4072e58d747744bc02c15a5b2f714f4
+
+Package: bluealsa
+Version: 4.3.0-r0
+Description: Bluetooth Audio ALSA Backend
+  BlueALSA is a replacement for BlueZ >= 5, with which one can achieve the
+  same Bluetooth audio profile support as with PulseAudio, but with fewer
+  dependencies and at a lower level in the software stack. It is designed
+  specifically for use on small, low-powered, dedicated audio or
+  audio/visual     systems where the high-level audio management features
+  of PulseAudio or     PipeWire are not required.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: bluealsa
+Homepage: https://github.com/Arkq/bluez-alsa
+Depends: bluez5 (>= 5.79), libasound2 (>= 1.2.13), libbsd0 (>= 0.12.2), libdbus-1-3 (>= 1.16.2), libglib-2.0-0 (>= 2.84.0), libncursesw6 (>= 6.5), libsbc1 (>= 2.0), libtinfo6 (>= 6.5), musl (>= 1.2.5+git0+c47ad25ea3)
+Recommends: bluealsa-aplay
+Source: bluealsa_4.3.0.bb
+Filename: bluealsa_4.3.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 106300
+MD5Sum: 7060c766dff277aa57a541fa3a9fa44b
+
+Package: bluealsa-aplay
+Version: 4.3.0-r0
+Description: Bluetooth Audio ALSA Backend
+  BlueALSA is a replacement for BlueZ >= 5, with which one can achieve the
+  same Bluetooth audio profile support as with PulseAudio, but with fewer
+  dependencies and at a lower level in the software stack. It is designed
+  specifically for use on small, low-powered, dedicated audio or
+  audio/visual     systems where the high-level audio management features
+  of PulseAudio or     PipeWire are not required.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: bluealsa
+Homepage: https://github.com/Arkq/bluez-alsa
+Depends: bluez5 (>= 5.79), libasound2 (>= 1.2.13), libdbus-1-3 (>= 1.16.2), musl (>= 1.2.5+git0+c47ad25ea3)
+Source: bluealsa_4.3.0.bb
+Filename: bluealsa-aplay_4.3.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 22222
+MD5Sum: b7bde67068f05f2ce3a7ea5c57753944
+
+Package: ccid
+Version: 1.5.5-r0
+Description: Generic USB CCID smart card reader driver
+  Generic USB CCID smart card reader driver.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ccid
+Homepage: https://ccid.apdu.fr/
+Depends: libusb-1.0-0 (>= 1.0.27), musl (>= 1.2.5+git0+c47ad25ea3), pcsc-lite
+Source: ccid_1.5.5.bb
+Filename: ccid_1.5.5-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 63496
+MD5Sum: dc81bdb542adb0ee0f510c716c744dfb
+
+Package: ffmpeg
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavcodec61 (>= 7.1.1), libavdevice61 (>= 7.1.1), libavfilter10 (>= 7.1.1), libavformat61 (>= 7.1.1), libavutil59 (>= 7.1.1), libswresample5 (>= 7.1.1), libswscale8 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Source: ffmpeg_7.1.1.bb
+Filename: ffmpeg_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 214908
+MD5Sum: f1831e2be0358fc50b814521045fa060
+
+Package: ffmpeg-examples
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-or-later & LGPL-2.1-or-later & ISC & MIT & BSD-2-Clause & BSD-3-Clause & IJG
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Source: ffmpeg_7.1.1.bb
+Filename: ffmpeg-examples_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 48616
+MD5Sum: d940df830547646e8eb8666b1f2b01b3
+
+Package: joe
+Version: 4.6-r0
+Description: Console text editor with good functionality, good choice for vi-haters
+  Console text editor with good functionality, good choice for vi-haters.
+Section: console/utils
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: joe
+Homepage: http://joe-editor.sourceforge.net/
+Depends: desktop-file-utils, libtinfo6 (>= 6.5), musl (>= 1.2.5+git0+c47ad25ea3), ncurses-terminfo
+Source: joe_4.6.bb
+Filename: joe_4.6-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 445176
+MD5Sum: f5373acbbf53f88dcfcb3477528dac90
+
+Package: libavcodec61
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavutil59 (>= 7.1.1), liblzma5 (>= 5.6.4), libswresample5 (>= 7.1.1), libtheora (>= 1.1.1), libz1 (>= 1.3.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavcodec
+Source: ffmpeg_7.1.1.bb
+Filename: libavcodec61_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 6151504
+MD5Sum: 22d480deb480b3b1b9f9c4f7014e395a
+
+Package: libavdevice61
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libasound2 (>= 1.2.13), libavcodec61 (>= 7.1.1), libavfilter10 (>= 7.1.1), libavformat61 (>= 7.1.1), libavutil59 (>= 7.1.1), libdrm2 (>= 2.4.124), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavdevice
+Source: ffmpeg_7.1.1.bb
+Filename: libavdevice61_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 31838
+MD5Sum: ee9f4f9df58e560ff0958754de0d7fe5
+
+Package: libavfilter10
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavcodec61 (>= 7.1.1), libavformat61 (>= 7.1.1), libavutil59 (>= 7.1.1), libswresample5 (>= 7.1.1), libswscale8 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavfilter
+Source: ffmpeg_7.1.1.bb
+Filename: libavfilter10_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1436410
+MD5Sum: 448a6ab2e82fcc5697857ba5a06e7931
+
+Package: libavformat61
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavcodec61 (>= 7.1.1), libavutil59 (>= 7.1.1), libbz2-1 (>= 1.0.8), libcrypto3 (>= 3.4.2), libssl3 (>= 3.4.2), libz1 (>= 1.3.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavformat
+Source: ffmpeg_7.1.1.bb
+Filename: libavformat61_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1203692
+MD5Sum: 84480f82fe4d019b02b19c7ba1681026
+
+Package: libavutil59
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libcrypto3 (>= 3.4.2), libdrm2 (>= 2.4.124), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libavutil
+Source: ffmpeg_7.1.1.bb
+Filename: libavutil59_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 322316
+MD5Sum: 71aaa60f3249350c3451fbe53ad3a6d4
+
+Package: libpcsclite1
+Version: 2.0.3-r0
+Description: PC/SC Lite smart card framework and applications
+  PC/SC Lite smart card framework and applications.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: pcsc-lite
+Homepage: https://pcsclite.apdu.fr/
+Depends: musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: pcsc-lite-lib
+Source: pcsc-lite_2.0.3.bb
+Filename: libpcsclite1_2.0.3-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 15450
+MD5Sum: 1fab7b52983e0d5c4b4fa568f7763c55
+
+Package: librtlsdr-bin
+Version: 2.0.2-r0
+Description: Software to turn the RTL2832U into a SDR
+  Software to turn the RTL2832U into a SDR.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: rtl-sdr
+Homepage: http://sdr.osmocom.org/trac/wiki/rtl-sdr
+Depends: librtlsdr0 (>= 2.0.2), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: rtl-sdr-bin
+Source: rtl-sdr_git.bb
+Filename: librtlsdr-bin_2.0.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 42774
+MD5Sum: 4b5844a1324d181820bbe75291ab315c
+
+Package: librtlsdr0
+Version: 2.0.2-r0
+Description: Software to turn the RTL2832U into a SDR
+  Software to turn the RTL2832U into a SDR.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: rtl-sdr
+Homepage: http://sdr.osmocom.org/trac/wiki/rtl-sdr
+Depends: libusb-1.0-0 (>= 1.0.27), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: rtl-sdr
+Source: rtl-sdr_git.bb
+Filename: librtlsdr0_2.0.2-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 25758
+MD5Sum: 63b2e3c52cb5deed7300cbbabe2be933
+
+Package: libsbc-examples
+Version: 2.0-r0
+Description: SBC Audio Codec
+  Bluetooth low-complexity, subband codec (SBC) library.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: sbc
+Homepage: https://www.bluez.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: sbc-examples
+Source: sbc_2.0.bb
+Filename: libsbc-examples_2.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 36824
+MD5Sum: 30875081ca49adf7f026096dfe6d9b62
+
+Package: libsbc1
+Version: 2.0-r0
+Description: SBC Audio Codec
+  Bluetooth low-complexity, subband codec (SBC) library.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: sbc
+Homepage: https://www.bluez.org
+Depends: musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: sbc
+Source: sbc_2.0.bb
+Filename: libsbc1_2.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 28626
+MD5Sum: d94c8a9ca9c563c695350449e68afd0e
+
+Package: libswresample5
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavutil59 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libswresample
+Source: ffmpeg_7.1.1.bb
+Filename: libswresample5_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 42256
+MD5Sum: dca1d91b362f2642316cc431545a111b
+
+Package: libswscale8
+Version: 7.1.1-r0.tyt1
+Description: A complete, cross-platform solution to record, convert and stream audio and video.
+  FFmpeg is the leading multimedia framework, able to decode, encode,
+  transcode,                mux, demux, stream, filter and play pretty much
+  anything that humans and machines                have created. It
+  supports the most obscure ancient formats up to the cutting edge.
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: ffmpeg
+Homepage: https://www.ffmpeg.org/
+Depends: libavutil59 (>= 7.1.1), musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libswscale
+Source: ffmpeg_7.1.1.bb
+Filename: libswscale8_7.1.1-r0.tyt1_cortexa7t2hf-neon-vfpv4.ipk
+Size: 162854
+MD5Sum: 83c4ead5cb203a240659561f3457c9bd
+
+Package: libusb-0.1-4
+Version: 1:0.1.8-r0
+Description: libusb-0.1 compatibility layer for libusb1
+  libusb-0.1 compatible layer for libusb1, a drop-in replacement that aims
+  to look, feel and behave exactly like libusb-0.1
+Section: libs
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: LGPL-2.1-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: libusb-compat
+Homepage: http://www.libusb.org/
+Depends: libusb1, musl (>= 1.2.5+git0+c47ad25ea3)
+Provides: libusb-compat
+Source: libusb-compat_0.1.8.bb
+Filename: libusb-0.1-4_0.1.8-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 7984
+MD5Sum: 97355c8644440001d8b484a64daeb270
+
+Package: pcsc-lite
+Version: 2.0.3-r0
+Description: PC/SC Lite smart card framework and applications
+  PC/SC Lite smart card framework and applications.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: BSD-3-Clause
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: pcsc-lite
+Homepage: https://pcsclite.apdu.fr/
+Depends: libsystemd0 (>= 257.6), libudev1 (>= 257.6), musl (>= 1.2.5+git0+c47ad25ea3)
+Recommends: ccid
+Provides: pcsc-lite-systemd
+Replaces: pcsc-lite-systemd
+Conflicts: pcsc-lite-systemd
+Source: pcsc-lite_2.0.3.bb
+Filename: pcsc-lite_2.0.3-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 52310
+MD5Sum: 5ae2eab3e4fd4b3900983000d3dd744e
+
+Package: pcsc-lite-spy
+Version: 2.0.3-r0
+Description: PC/SC Lite smart card framework and applications
+  PC/SC Lite smart card framework and applications.
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-3.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: pcsc-lite
+Homepage: https://pcsclite.apdu.fr/
+Depends: musl (>= 1.2.5+git0+c47ad25ea3), python3-core
+Source: pcsc-lite_2.0.3.bb
+Filename: pcsc-lite-spy_2.0.3-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 16912
+MD5Sum: 08d29af0e8d448d98b51ccc1c5c91353
+
+Package: rage
+Version: 0.10.0-r0
+Description: Rust implementation of the age encryption tool
+  A simple, modern and secure file encryption tool
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: MIT & Apache-2.0
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: rage
+Homepage: https://github.com/str4d/rage
+Depends: libgcc1 (>= 14.3.0), musl (>= 1.2.5+git0+c47ad25ea3)
+Source: rage_0.10.0.bb
+Filename: rage_0.10.0-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 1376834
+MD5Sum: f55d23ca3c1ed2aee2294de019026c7c
+
+Package: rtl-433
+Version: 25.12-r0
+Description: Generic data receiver for ISM band devices
+  Decode radio transmissions using RTL-SDR
+Section: base
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-or-later
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: rtl-433
+Homepage: https://github.com/merbanan/rtl_433
+Depends: libcrypto3 (>= 3.4.2), librtlsdr0 (>= 2.0.2), libssl3 (>= 3.4.2), libusb-1.0-0 (>= 1.0.27), musl (>= 1.2.5+git0+c47ad25ea3)
+Source: rtl-433_25.12.bb
+Filename: rtl-433_25.12-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 402822
+MD5Sum: a57a9c9063156f806e2f26fa108f9a2a
+
+Package: wireguard-tools
+Version: 1.0.20260223-r0
+Description: WireGuard userspace tools
+  Userspace utilities for configuring WireGuard tunnels, including wg and
+  wg-quick.
+Section: net
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: cortexa7t2hf-neon-vfpv4
+OE: wireguard-tools
+Homepage: https://www.wireguard.com/
+Depends: bash, musl (>= 1.2.5+git0+c47ad25ea3)
+Source: wireguard-tools_1.0.20260223.bb
+Filename: wireguard-tools_1.0.20260223-r0_cortexa7t2hf-neon-vfpv4.ipk
+Size: 37546
+MD5Sum: a5b3a2db1b8ee090c4aa44cc4f319271

@@ -1,0 +1,198 @@
+Package: kernel-module-asix-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: asix kernel module
+  asix kernel module; ASIX AX8817X based USB 2.0 Ethernet Devices
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-libphy-6.1.99-rockchip-standard-r5, kernel-module-mii-6.1.99-rockchip-standard-r5, kernel-module-phylink-6.1.99-rockchip-standard-r5, kernel-module-selftests-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5, kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Provides: kernel-module-asix
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-asix-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 15110
+MD5Sum: 2d087d2d7359e5c3d3607541b7fff245
+
+Package: kernel-module-ax88179-178a-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: ax88179-178a kernel module
+  ax88179-178a kernel module; ASIX AX88179/178A based USB 3.0/2.0 Gigabit
+  Ethernet Devices
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-mii-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5, kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Provides: kernel-module-ax88179-178a
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-ax88179-178a-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 10676
+MD5Sum: 530f4f02e4063c41e8b0fad346572fb1
+
+Package: kernel-module-ax88796b-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: ax88796b kernel module
+  ax88796b kernel module; Asix PHY driver
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-libphy-6.1.99-rockchip-standard-r5
+Provides: kernel-module-ax88796b
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-ax88796b-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 2960
+MD5Sum: 9a03a8009459c4e744ebfb48026e81ca
+
+Package: kernel-module-cdc-ether-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: cdc-ether kernel module
+  cdc-ether kernel module; USB CDC Ethernet devices
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5, kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Provides: kernel-module-cdc-ether
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-cdc-ether-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 6074
+MD5Sum: 594a158d301c6897197170a0cc6b48dd
+
+Package: kernel-module-cdc-ncm-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: cdc-ncm kernel module
+  cdc-ncm kernel module; USB CDC NCM host driver
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-cdc-ether-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5, kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Provides: kernel-module-cdc-ncm
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-cdc-ncm-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 12146
+MD5Sum: 86aa276a6fb6e1ed9457f89ee1cf5fe7
+
+Package: kernel-module-cdc-subset-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: cdc-subset kernel module
+  cdc-subset kernel module; Simple 'CDC Subset' USB networking links
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5, kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Provides: kernel-module-cdc-subset
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-cdc-subset-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 2952
+MD5Sum: 3570234e25160c410119d71a74b3b138
+
+Package: kernel-module-net1080-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: net1080 kernel module
+  net1080 kernel module; NetChip 1080 based USB Host-to-Host Links
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5, kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Provides: kernel-module-net1080
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-net1080-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 3682
+MD5Sum: 798e339d12061974196642999ba3368a
+
+Package: kernel-module-r8152-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: r8152 kernel module
+  r8152 kernel module; Realtek RTL8152/RTL8153 Based USB Ethernet Adapters
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-mii-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5
+Provides: kernel-module-r8152
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-r8152-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 39214
+MD5Sum: 9a59aa5a6272e14cdfeb698ad3946043
+
+Package: kernel-module-r8153-ecm-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: r8153-ecm kernel module
+  r8153-ecm kernel module; Realtek USB ECM device
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-cdc-ether-6.1.99-rockchip-standard-r5, kernel-module-r8152-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5, kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Provides: kernel-module-r8153-ecm
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-r8153-ecm-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 3260
+MD5Sum: cc51288bcb3ba06be0f1be4bb84183be
+
+Package: kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: usbnet kernel module
+  usbnet kernel module; USB network driver framework
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-mii-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5
+Provides: kernel-module-usbnet
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-usbnet-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 15384
+MD5Sum: 846d648b358d5c407122eece63e42a2a
+
+Package: kernel-module-zaurus-6.1.99-rockchip-standard-r5
+Version: 6.1-r5
+Description: zaurus kernel module
+  zaurus kernel module; Sharp Zaurus PDA, and compatible products
+Section: kernel
+Priority: optional
+Maintainer: Poky Maintainers <poky@lists.yoctoproject.org>
+License: GPL-2.0-only
+Architecture: luckfox_lyra
+OE: linux-rockchip
+Homepage: https://www.yoctoproject.org/
+Depends: kernel-6.1.99-rockchip-standard-r5, kernel-module-cdc-ether-6.1.99-rockchip-standard-r5, kernel-module-usbcore-6.1.99-rockchip-standard-r5, kernel-module-usbnet-6.1.99-rockchip-standard-r5
+Provides: kernel-module-zaurus
+Source: linux-rockchip_6.1.bb
+Filename: kernel-module-zaurus-6.1.99-rockchip-standard-r5_6.1-r5_luckfox_lyra.ipk
+Size: 3784
+MD5Sum: 686c56e4ed091080a8aa3e1bc13ab5e2

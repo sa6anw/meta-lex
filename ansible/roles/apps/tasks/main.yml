@@ -1,8 +1,0 @@
-# The lex applications (tui, tai, tyt, thd, tyk) are being packaged in
-# meta-lex. Until then lex_apps is empty and they are installed by hand.
-- name: Install lex applications
-  become: true
-  community.general.opkg:
-    name: "{{ lex_apps }}"
-    state: present
-  when: lex_apps | length > 0

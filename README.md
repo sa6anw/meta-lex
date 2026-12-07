@@ -7,7 +7,9 @@ Bluetooth. Named after Lex Murphy: *"It's a UNIX system! I know this!"*
 - **A Yocto layer** with recipes Calculinux does not ship, or ships built
   differently.
 - **An opkg feed** of those packages, published on GitHub Pages.
-- **An Ansible playbook** that sets up a freshly flashed SD card.
+
+lex's own configuration (users, settings, applications) lives in a separate
+private repository that uses this feed.
 
 ## Using the feed
 
@@ -19,7 +21,6 @@ echo 'src/gz lex-cortexa7t2hf-neon-vfpv4 https://sa6anw.github.io/meta-lex/corte
 sudo opkg update
 ```
 
-The playbook does this for you.
 
 | Package | Why |
 |---|---|
@@ -59,37 +60,14 @@ layout:
 - GitHub Pages serves the `gh-pages` branch. `publish-feed.sh` replaces it
   with a single fresh commit each time, so old IPKs do not accumulate.
 
-## Setting up an SD card
-
-1. Flash Calculinux and connect to WiFi on the device (`iwctl`).
-2. Copy `ansible/secrets.example.yml` to `ansible/secrets.yml` (git-ignored)
-   and fill in WiFi networks and API keys.
-3. Create the user and install SSH keys:
-
-   ```sh
-   cd ansible
-   ansible-playbook bootstrap.yml -e ansible_host=<ip> -e ansible_user=root -k
-   ```
-
-4. Configure everything else, now and whenever something changes:
-
-   ```sh
-   ansible-playbook site.yml -K
-   ```
-
-Roles: `base` (hostname, feeds, packages, WiFi), `user` (shell files, `~/.tui`,
-SSH keys, tai config) and `apps` (lex's own applications). Run one with
-`--tags user`; preview with `--check --diff`.
-
 ## Status
 
-- The packages in the feed run on lex today; the playbook's `user` role has been
-  dry-run against lex.
-- Not yet tested: `bootstrap.yml` on a fresh card, the `base` role.
-- tui, tai, tyt, thd and tyk are not packaged yet, so `apps` installs nothing.
+- The packages in the feed run on lex.
+- USB Ethernet modules (`linux-rockchip new-only`) are built but not yet
+  tested on a device.
 
 ## Developed with AI
 
-Recipes, scripts and playbooks are largely written by AI assistants, guided
+Recipes and scripts are largely written by AI assistants, guided
 and reviewed by a human. Read them as you would a contribution from a capable
 stranger.

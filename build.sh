@@ -51,9 +51,17 @@ trap cleanup EXIT
 [[ -f "$KAS_SOURCE" ]] || die "KAS configuration not found: $KAS_SOURCE"
 [[ -f "$PACKAGES_FILE" ]] || die "packages.conf not found: $PACKAGES_FILE"
 
-mapfile -t PACKAGES < <(
-    sed -e 's/[[:space:]]*#.*$//' -e 's/[[:space:]]*$//' -e '/^$/d' "$PACKAGES_FILE"
-)
+PACKAGES=()
+FORCED=()
+while read -r recipe flag; do
+    [[ -n "$recipe" ]] || continue
+    PACKAGES+=("$recipe")
+    case "${flag:-}" in
+        "") FORCED+=("$recipe") ;;
+        new-only) ;;
+        *) die "Unknown flag '$flag' for $recipe in $PACKAGES_FILE" ;;
+    esac
+done < <(sed -e 's/[[:space:]]*#.*$//' "$PACKAGES_FILE")
 ((${#PACKAGES[@]} > 0)) || die "No recipes in $PACKAGES_FILE"
 
 echo "==> Recipes:"
@@ -100,11 +108,13 @@ done
 
 echo "==> Building"
 export KAS_BUILD_DIR="$BUILD_DIR"
+# The layer repos kas clones (poky, meta-arm, ...) live next to Calculinux.
+export KAS_WORK_DIR="${KAS_WORK_DIR:-"$CALCULINUX_DIR"}"
 "$CALCULINUX_DIR/kas-container" shell "$KAS_FILE" -c \
     "${CRATE_TASKS}bitbake ${PACKAGES[*]}"
 
 echo "==> Generating feed"
-BUILD_DIR="$BUILD_DIR" FEED_DIR="$FEED_DIR" FORCE_RECIPES="${PACKAGES[*]}" \
+BUILD_DIR="$BUILD_DIR" FEED_DIR="$FEED_DIR" FORCE_RECIPES="${FORCED[*]}" \
     "$ROOT/generate-feed.sh"
 
 echo "==> Done. Publish with ./publish-feed.sh"

@@ -63,8 +63,10 @@ layout:
 ## Status
 
 - The packages in the feed run on lex.
-- USB Ethernet modules (`linux-rockchip new-only`) are built but not yet
-  tested on a device.
+- USB Ethernet modules (`linux-rockchip new-only`) work on Calculinux
+  `ee83242` (kernel `6.1.99-rockchip-standard-r5`): an RTL8152 adapter loads
+  `r8152` on hotplug and comes up as `eth0`. They must be rebuilt whenever
+  Calculinux changes its kernel.
 
 ## Developed with AI
 
